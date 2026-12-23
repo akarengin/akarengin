@@ -1,8 +1,8 @@
 # Engin Akar 👋
 
-### Java Backend Engineer • Spring Boot • Microservices • Distributed Systems
+### Software Developer • Spring Boot • Microservices • Distributed Systems
 
-Backend engineer with 3+ years of experience building reliable backend systems, REST APIs, and microservices for enterprise applications.
+Backend developer with 3+ years of experience building reliable backend systems, REST APIs, and microservices for enterprise applications.
 
 - 🔭 **Currently working on:** [PulseForge](https://github.com/akarengin/pulseforge), a multi-tenant event ingestion and querying platform.
 - 🌱 **Currently learning:** Distributed systems, software architecture, and cloud-native development.
